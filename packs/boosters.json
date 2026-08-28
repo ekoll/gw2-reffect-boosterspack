@@ -149,6 +149,88 @@
           "icons": [
             {
               "enabled": true,
+              "name": "Reinforced Armor",
+              "trigger": {
+                "source": {
+                  "type": "Buff",
+                  "combatant": "Player",
+                  "ids": [
+                    9283
+                  ]
+                },
+                "threshold": {
+                  "threshold_type": "Always",
+                  "amount_type": "Intensity"
+                }
+              },
+              "filter": {
+                "player": {
+                  "combat": null,
+                  "weapons": [],
+                  "weapon_mode": "Any",
+                  "sigils": [],
+                  "sigil_mode": "Any",
+                  "relics": [],
+                  "traits": [],
+                  "trait_mode": "All",
+                  "specs": [],
+                  "skill_selections": [],
+                  "skill_selections_mode": "All",
+                  "prof_selections": [],
+                  "pets": [],
+                  "pet_mode": "All",
+                  "mounts": []
+                },
+                "map": {
+                  "category": [],
+                  "whitelist": true,
+                  "ids": []
+                }
+              },
+              "icon": "Automatic",
+              "tint": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ],
+              "zoom": 1.0,
+              "round": 0.0,
+              "border_size": 0.0,
+              "border_color": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "conditions": [
+                {
+                  "trigger": {
+                    "ProgressThreshold": {
+                      "threshold_type": "Missing",
+                      "amount_type": "Intensity"
+                    }
+                  },
+                  "properties": {
+                    "tint": [
+                      1.0,
+                      1.0,
+                      1.0,
+                      0.29411766
+                    ],
+                    "zoom": null,
+                    "round": null,
+                    "border_size": null,
+                    "border_color": null
+                  }
+                }
+              ],
+              "duration_bar": true,
+              "duration_text": false,
+              "stacks_text": false
+            },
+            {
+              "enabled": true,
               "name": "Experience Booster",
               "trigger": {
                 "source": {
@@ -642,6 +724,88 @@
             },
             {
               "enabled": true,
+              "name": "Coin Bonus",
+              "trigger": {
+                "source": {
+                  "type": "Buff",
+                  "combatant": "Player",
+                  "ids": [
+                    16990
+                  ]
+                },
+                "threshold": {
+                  "threshold_type": "Always",
+                  "amount_type": "Intensity"
+                }
+              },
+              "filter": {
+                "player": {
+                  "combat": null,
+                  "weapons": [],
+                  "weapon_mode": "Any",
+                  "sigils": [],
+                  "sigil_mode": "Any",
+                  "relics": [],
+                  "traits": [],
+                  "trait_mode": "All",
+                  "specs": [],
+                  "skill_selections": [],
+                  "skill_selections_mode": "All",
+                  "prof_selections": [],
+                  "pets": [],
+                  "pet_mode": "All",
+                  "mounts": []
+                },
+                "map": {
+                  "category": [],
+                  "whitelist": true,
+                  "ids": []
+                }
+              },
+              "icon": "Automatic",
+              "tint": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ],
+              "zoom": 1.0,
+              "round": 0.0,
+              "border_size": 0.0,
+              "border_color": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "conditions": [
+                {
+                  "trigger": {
+                    "ProgressThreshold": {
+                      "threshold_type": "Missing",
+                      "amount_type": "Intensity"
+                    }
+                  },
+                  "properties": {
+                    "tint": [
+                      1.0,
+                      1.0,
+                      1.0,
+                      0.29411766
+                    ],
+                    "zoom": null,
+                    "round": null,
+                    "border_size": null,
+                    "border_color": null
+                  }
+                }
+              ],
+              "duration_bar": true,
+              "duration_text": false,
+              "stacks_text": false
+            },
+            {
+              "enabled": true,
               "name": "50% WvW Experience Bonus",
               "trigger": {
                 "source": {
@@ -801,6 +965,128 @@
                   }
                 }
               ],
+              "duration_bar": true,
+              "duration_text": false,
+              "stacks_text": false
+            },
+            {
+              "enabled": true,
+              "name": "Crafting Critical Chance Boost",
+              "trigger": {
+                "source": {
+                  "type": "Buff",
+                  "combatant": "Player",
+                  "ids": [
+                    10500
+                  ]
+                },
+                "threshold": {
+                  "threshold_type": "Present",
+                  "amount_type": "Intensity"
+                }
+              },
+              "filter": {
+                "player": {
+                  "combat": null,
+                  "weapons": [],
+                  "weapon_mode": "Any",
+                  "sigils": [],
+                  "sigil_mode": "Any",
+                  "relics": [],
+                  "traits": [],
+                  "trait_mode": "All",
+                  "specs": [],
+                  "skill_selections": [],
+                  "skill_selections_mode": "All",
+                  "prof_selections": [],
+                  "pets": [],
+                  "pet_mode": "All",
+                  "mounts": []
+                },
+                "map": {
+                  "category": [],
+                  "whitelist": true,
+                  "ids": []
+                }
+              },
+              "icon": "Automatic",
+              "tint": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ],
+              "zoom": 1.0,
+              "round": 0.0,
+              "border_size": 0.0,
+              "border_color": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "conditions": [],
+              "duration_bar": true,
+              "duration_text": false,
+              "stacks_text": false
+            },
+            {
+              "enabled": true,
+              "name": "Healthful Rejuvenation",
+              "trigger": {
+                "source": {
+                  "type": "Buff",
+                  "combatant": "Player",
+                  "ids": [
+                    10492
+                  ]
+                },
+                "threshold": {
+                  "threshold_type": "Present",
+                  "amount_type": "Intensity"
+                }
+              },
+              "filter": {
+                "player": {
+                  "combat": null,
+                  "weapons": [],
+                  "weapon_mode": "Any",
+                  "sigils": [],
+                  "sigil_mode": "Any",
+                  "relics": [],
+                  "traits": [],
+                  "trait_mode": "All",
+                  "specs": [],
+                  "skill_selections": [],
+                  "skill_selections_mode": "All",
+                  "prof_selections": [],
+                  "pets": [],
+                  "pet_mode": "All",
+                  "mounts": []
+                },
+                "map": {
+                  "category": [],
+                  "whitelist": true,
+                  "ids": []
+                }
+              },
+              "icon": "Automatic",
+              "tint": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ],
+              "zoom": 1.0,
+              "round": 0.0,
+              "border_size": 0.0,
+              "border_color": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "conditions": [],
               "duration_bar": true,
               "duration_text": false,
               "stacks_text": false
@@ -1870,6 +2156,696 @@
                   "combatant": "Player",
                   "ids": [
                     958
+                  ]
+                },
+                "threshold": {
+                  "threshold_type": "Always",
+                  "amount_type": "Intensity"
+                }
+              },
+              "filter": {
+                "player": {
+                  "combat": null,
+                  "weapons": [],
+                  "weapon_mode": "Any",
+                  "sigils": [],
+                  "sigil_mode": "Any",
+                  "relics": [],
+                  "traits": [],
+                  "trait_mode": "All",
+                  "specs": [],
+                  "skill_selections": [],
+                  "skill_selections_mode": "All",
+                  "prof_selections": [],
+                  "pets": [],
+                  "pet_mode": "All",
+                  "mounts": []
+                },
+                "map": {
+                  "category": [],
+                  "whitelist": true,
+                  "ids": []
+                }
+              },
+              "icon": "Automatic",
+              "tint": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ],
+              "zoom": 1.0,
+              "round": 0.0,
+              "border_size": 0.0,
+              "border_color": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "conditions": [
+                {
+                  "trigger": {
+                    "ProgressThreshold": {
+                      "threshold_type": "Missing",
+                      "amount_type": "Intensity"
+                    }
+                  },
+                  "properties": {
+                    "tint": [
+                      1.0,
+                      1.0,
+                      1.0,
+                      0.29411766
+                    ],
+                    "zoom": null,
+                    "round": null,
+                    "border_size": null,
+                    "border_color": null
+                  }
+                }
+              ],
+              "duration_bar": true,
+              "duration_text": false,
+              "stacks_text": false
+            }
+          ]
+        },
+        {
+          "enabled": true,
+          "name": "Fractal",
+          "anchor": "Parent",
+          "pos": [
+            0.0,
+            80.0
+          ],
+          "opacity": 1.0,
+          "trigger": {
+            "source": {
+              "type": "Inherit"
+            },
+            "threshold": {
+              "threshold_type": "Always",
+              "amount_type": "Intensity"
+            }
+          },
+          "filter": {
+            "player": {
+              "combat": null,
+              "weapons": [],
+              "weapon_mode": "Any",
+              "sigils": [],
+              "sigil_mode": "Any",
+              "relics": [],
+              "traits": [],
+              "trait_mode": "All",
+              "specs": [],
+              "skill_selections": [],
+              "skill_selections_mode": "All",
+              "prof_selections": [],
+              "pets": [],
+              "pet_mode": "All",
+              "mounts": []
+            },
+            "map": {
+              "category": [],
+              "whitelist": true,
+              "ids": []
+            }
+          },
+          "animation": null,
+          "type": "IconList",
+          "layout": "Dynamic",
+          "direction": "Left",
+          "size": [
+            32.0,
+            32.0
+          ],
+          "pad": 2.0,
+          "icons": [
+            {
+              "enabled": true,
+              "name": "Fractal Nothing",
+              "trigger": {
+                "source": {
+                  "type": "Buff",
+                  "combatant": "Player",
+                  "ids": [
+                    47248,
+                    48191,
+                    48414,
+                    47222
+                  ]
+                },
+                "threshold": {
+                  "threshold_type": "Missing",
+                  "amount_type": "Intensity"
+                }
+              },
+              "filter": {
+                "player": {
+                  "combat": null,
+                  "weapons": [],
+                  "weapon_mode": "Any",
+                  "sigils": [],
+                  "sigil_mode": "Any",
+                  "relics": [],
+                  "traits": [],
+                  "trait_mode": "All",
+                  "specs": [],
+                  "skill_selections": [],
+                  "skill_selections_mode": "All",
+                  "prof_selections": [],
+                  "pets": [],
+                  "pet_mode": "All",
+                  "mounts": []
+                },
+                "map": {
+                  "category": [],
+                  "whitelist": true,
+                  "ids": []
+                }
+              },
+              "icon": "Automatic",
+              "tint": [
+                1.0,
+                1.0,
+                1.0,
+                0.29411766
+              ],
+              "zoom": 1.0,
+              "round": 0.0,
+              "border_size": 1.0,
+              "border_color": [
+                0.6666667,
+                0.6666667,
+                0.6666667,
+                1.0
+              ],
+              "conditions": [],
+              "duration_bar": true,
+              "duration_text": false,
+              "stacks_text": false
+            },
+            {
+              "enabled": true,
+              "name": "Fractal Savant",
+              "trigger": {
+                "source": {
+                  "type": "Buff",
+                  "combatant": "Player",
+                  "ids": [
+                    47248
+                  ]
+                },
+                "threshold": {
+                  "threshold_type": "Present",
+                  "amount_type": "Intensity"
+                }
+              },
+              "filter": {
+                "player": {
+                  "combat": null,
+                  "weapons": [],
+                  "weapon_mode": "Any",
+                  "sigils": [],
+                  "sigil_mode": "Any",
+                  "relics": [],
+                  "traits": [],
+                  "trait_mode": "All",
+                  "specs": [],
+                  "skill_selections": [],
+                  "skill_selections_mode": "All",
+                  "prof_selections": [],
+                  "pets": [],
+                  "pet_mode": "All",
+                  "mounts": []
+                },
+                "map": {
+                  "category": [],
+                  "whitelist": true,
+                  "ids": []
+                }
+              },
+              "icon": "Automatic",
+              "tint": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ],
+              "zoom": 1.0,
+              "round": 0.0,
+              "border_size": 1.0,
+              "border_color": [
+                0.9882353,
+                0.8156863,
+                0.043137256,
+                1.0
+              ],
+              "conditions": [],
+              "duration_bar": true,
+              "duration_text": false,
+              "stacks_text": false
+            },
+            {
+              "enabled": true,
+              "name": "Fractal Prodigy",
+              "trigger": {
+                "source": {
+                  "type": "Buff",
+                  "combatant": "Player",
+                  "ids": [
+                    48191
+                  ]
+                },
+                "threshold": {
+                  "threshold_type": "Present",
+                  "amount_type": "Intensity"
+                }
+              },
+              "filter": {
+                "player": {
+                  "combat": null,
+                  "weapons": [],
+                  "weapon_mode": "Any",
+                  "sigils": [],
+                  "sigil_mode": "Any",
+                  "relics": [],
+                  "traits": [],
+                  "trait_mode": "All",
+                  "specs": [],
+                  "skill_selections": [],
+                  "skill_selections_mode": "All",
+                  "prof_selections": [],
+                  "pets": [],
+                  "pet_mode": "All",
+                  "mounts": []
+                },
+                "map": {
+                  "category": [],
+                  "whitelist": true,
+                  "ids": []
+                }
+              },
+              "icon": "Automatic",
+              "tint": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ],
+              "zoom": 1.0,
+              "round": 0.0,
+              "border_size": 1.0,
+              "border_color": [
+                1.0,
+                0.6431373,
+                0.019607844,
+                1.0
+              ],
+              "conditions": [],
+              "duration_bar": true,
+              "duration_text": false,
+              "stacks_text": false
+            },
+            {
+              "enabled": true,
+              "name": "Fractal Champion",
+              "trigger": {
+                "source": {
+                  "type": "Buff",
+                  "combatant": "Player",
+                  "ids": [
+                    48414
+                  ]
+                },
+                "threshold": {
+                  "threshold_type": "Present",
+                  "amount_type": "Intensity"
+                }
+              },
+              "filter": {
+                "player": {
+                  "combat": null,
+                  "weapons": [],
+                  "weapon_mode": "Any",
+                  "sigils": [],
+                  "sigil_mode": "Any",
+                  "relics": [],
+                  "traits": [],
+                  "trait_mode": "All",
+                  "specs": [],
+                  "skill_selections": [],
+                  "skill_selections_mode": "All",
+                  "prof_selections": [],
+                  "pets": [],
+                  "pet_mode": "All",
+                  "mounts": []
+                },
+                "map": {
+                  "category": [],
+                  "whitelist": true,
+                  "ids": []
+                }
+              },
+              "icon": "Automatic",
+              "tint": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ],
+              "zoom": 1.0,
+              "round": 0.0,
+              "border_size": 1.0,
+              "border_color": [
+                0.9843137,
+                0.24313726,
+                0.5529412,
+                1.0
+              ],
+              "conditions": [],
+              "duration_bar": true,
+              "duration_text": false,
+              "stacks_text": false
+            },
+            {
+              "enabled": true,
+              "name": "Fractal God",
+              "trigger": {
+                "source": {
+                  "type": "Buff",
+                  "combatant": "Player",
+                  "ids": [
+                    47222
+                  ]
+                },
+                "threshold": {
+                  "threshold_type": "Present",
+                  "amount_type": "Intensity"
+                }
+              },
+              "filter": {
+                "player": {
+                  "combat": null,
+                  "weapons": [],
+                  "weapon_mode": "Any",
+                  "sigils": [],
+                  "sigil_mode": "Any",
+                  "relics": [],
+                  "traits": [],
+                  "trait_mode": "All",
+                  "specs": [],
+                  "skill_selections": [],
+                  "skill_selections_mode": "All",
+                  "prof_selections": [],
+                  "pets": [],
+                  "pet_mode": "All",
+                  "mounts": []
+                },
+                "map": {
+                  "category": [],
+                  "whitelist": true,
+                  "ids": []
+                }
+              },
+              "icon": "Automatic",
+              "tint": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ],
+              "zoom": 1.0,
+              "round": 0.0,
+              "border_size": 1.0,
+              "border_color": [
+                0.29803923,
+                0.07450981,
+                0.6156863,
+                1.0
+              ],
+              "conditions": [],
+              "duration_bar": true,
+              "duration_text": false,
+              "stacks_text": false
+            },
+            {
+              "enabled": true,
+              "name": "Mist Defensive Potion",
+              "trigger": {
+                "source": {
+                  "type": "Buff",
+                  "combatant": "Player",
+                  "ids": [
+                    32134
+                  ]
+                },
+                "threshold": {
+                  "threshold_type": "Always",
+                  "amount_type": "Intensity"
+                }
+              },
+              "filter": {
+                "player": {
+                  "combat": null,
+                  "weapons": [],
+                  "weapon_mode": "Any",
+                  "sigils": [],
+                  "sigil_mode": "Any",
+                  "relics": [],
+                  "traits": [],
+                  "trait_mode": "All",
+                  "specs": [],
+                  "skill_selections": [],
+                  "skill_selections_mode": "All",
+                  "prof_selections": [],
+                  "pets": [],
+                  "pet_mode": "All",
+                  "mounts": []
+                },
+                "map": {
+                  "category": [],
+                  "whitelist": true,
+                  "ids": []
+                }
+              },
+              "icon": "Automatic",
+              "tint": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ],
+              "zoom": 1.0,
+              "round": 0.0,
+              "border_size": 1.0,
+              "border_color": [
+                0.9882353,
+                0.8156863,
+                0.043137256,
+                1.0
+              ],
+              "conditions": [
+                {
+                  "trigger": {
+                    "ProgressThreshold": {
+                      "threshold_type": "Missing",
+                      "amount_type": "Intensity"
+                    }
+                  },
+                  "properties": {
+                    "tint": [
+                      1.0,
+                      1.0,
+                      1.0,
+                      0.29411766
+                    ],
+                    "zoom": null,
+                    "round": null,
+                    "border_size": null,
+                    "border_color": null
+                  }
+                }
+              ],
+              "duration_bar": true,
+              "duration_text": false,
+              "stacks_text": false
+            },
+            {
+              "enabled": true,
+              "name": "Mist Mobility Potion",
+              "trigger": {
+                "source": {
+                  "type": "Buff",
+                  "combatant": "Player",
+                  "ids": [
+                    33024
+                  ]
+                },
+                "threshold": {
+                  "threshold_type": "Always",
+                  "amount_type": "Intensity"
+                }
+              },
+              "filter": {
+                "player": {
+                  "combat": null,
+                  "weapons": [],
+                  "weapon_mode": "Any",
+                  "sigils": [],
+                  "sigil_mode": "Any",
+                  "relics": [],
+                  "traits": [],
+                  "trait_mode": "All",
+                  "specs": [],
+                  "skill_selections": [],
+                  "skill_selections_mode": "All",
+                  "prof_selections": [],
+                  "pets": [],
+                  "pet_mode": "All",
+                  "mounts": []
+                },
+                "map": {
+                  "category": [],
+                  "whitelist": true,
+                  "ids": []
+                }
+              },
+              "icon": "Automatic",
+              "tint": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ],
+              "zoom": 1.0,
+              "round": 0.0,
+              "border_size": 1.0,
+              "border_color": [
+                0.9882353,
+                0.8156863,
+                0.043137256,
+                1.0
+              ],
+              "conditions": [
+                {
+                  "trigger": {
+                    "ProgressThreshold": {
+                      "threshold_type": "Missing",
+                      "amount_type": "Intensity"
+                    }
+                  },
+                  "properties": {
+                    "tint": [
+                      1.0,
+                      1.0,
+                      1.0,
+                      0.29411766
+                    ],
+                    "zoom": null,
+                    "round": null,
+                    "border_size": null,
+                    "border_color": null
+                  }
+                }
+              ],
+              "duration_bar": true,
+              "duration_text": false,
+              "stacks_text": false
+            },
+            {
+              "enabled": true,
+              "name": "Mist Offensive Potion",
+              "trigger": {
+                "source": {
+                  "type": "Buff",
+                  "combatant": "Player",
+                  "ids": [
+                    32473
+                  ]
+                },
+                "threshold": {
+                  "threshold_type": "Present",
+                  "amount_type": "Intensity"
+                }
+              },
+              "filter": {
+                "player": {
+                  "combat": null,
+                  "weapons": [],
+                  "weapon_mode": "Any",
+                  "sigils": [],
+                  "sigil_mode": "Any",
+                  "relics": [],
+                  "traits": [],
+                  "trait_mode": "All",
+                  "specs": [],
+                  "skill_selections": [],
+                  "skill_selections_mode": "All",
+                  "prof_selections": [],
+                  "pets": [],
+                  "pet_mode": "All",
+                  "mounts": []
+                },
+                "map": {
+                  "category": [],
+                  "whitelist": true,
+                  "ids": []
+                }
+              },
+              "icon": "Automatic",
+              "tint": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ],
+              "zoom": 1.0,
+              "round": 0.0,
+              "border_size": 1.0,
+              "border_color": [
+                0.9882353,
+                0.8156863,
+                0.043137256,
+                1.0
+              ],
+              "conditions": [
+                {
+                  "trigger": {
+                    "ProgressThreshold": {
+                      "threshold_type": "Missing",
+                      "amount_type": "Intensity"
+                    }
+                  },
+                  "properties": {
+                    "tint": [
+                      1.0,
+                      1.0,
+                      1.0,
+                      0.29411766
+                    ],
+                    "zoom": null,
+                    "round": null,
+                    "border_size": null,
+                    "border_color": null
+                  }
+                }
+              ],
+              "duration_bar": true,
+              "duration_text": false,
+              "stacks_text": false
+            },
+            {
+              "enabled": true,
+              "name": "Anguished Tear of Alba",
+              "trigger": {
+                "source": {
+                  "type": "Buff",
+                  "combatant": "Player",
+                  "ids": [
+                    35919
                   ]
                 },
                 "threshold": {
@@ -42283,614 +43259,6 @@
         },
         {
           "enabled": true,
-          "name": "Fractal",
-          "anchor": "Parent",
-          "pos": [
-            0.0,
-            80.0
-          ],
-          "opacity": 1.0,
-          "trigger": {
-            "source": {
-              "type": "Inherit"
-            },
-            "threshold": {
-              "threshold_type": "Always",
-              "amount_type": "Intensity"
-            }
-          },
-          "filter": {
-            "player": {
-              "combat": null,
-              "weapons": [],
-              "weapon_mode": "Any",
-              "sigils": [],
-              "sigil_mode": "Any",
-              "relics": [],
-              "traits": [],
-              "trait_mode": "All",
-              "specs": [],
-              "skill_selections": [],
-              "skill_selections_mode": "All",
-              "prof_selections": [],
-              "pets": [],
-              "pet_mode": "All",
-              "mounts": []
-            },
-            "map": {
-              "category": [],
-              "whitelist": true,
-              "ids": []
-            }
-          },
-          "animation": null,
-          "type": "IconList",
-          "layout": "Dynamic",
-          "direction": "Left",
-          "size": [
-            32.0,
-            32.0
-          ],
-          "pad": 2.0,
-          "icons": [
-            {
-              "enabled": true,
-              "name": "Fractal Nothing",
-              "trigger": {
-                "source": {
-                  "type": "Buff",
-                  "combatant": "Player",
-                  "ids": [
-                    47248,
-                    48191,
-                    48414,
-                    47222
-                  ]
-                },
-                "threshold": {
-                  "threshold_type": "Missing",
-                  "amount_type": "Intensity"
-                }
-              },
-              "filter": {
-                "player": {
-                  "combat": null,
-                  "weapons": [],
-                  "weapon_mode": "Any",
-                  "sigils": [],
-                  "sigil_mode": "Any",
-                  "relics": [],
-                  "traits": [],
-                  "trait_mode": "All",
-                  "specs": [],
-                  "skill_selections": [],
-                  "skill_selections_mode": "All",
-                  "prof_selections": [],
-                  "pets": [],
-                  "pet_mode": "All",
-                  "mounts": []
-                },
-                "map": {
-                  "category": [],
-                  "whitelist": true,
-                  "ids": []
-                }
-              },
-              "icon": "Automatic",
-              "tint": [
-                1.0,
-                1.0,
-                1.0,
-                0.29411766
-              ],
-              "zoom": 1.0,
-              "round": 0.0,
-              "border_size": 1.0,
-              "border_color": [
-                0.6666667,
-                0.6666667,
-                0.6666667,
-                1.0
-              ],
-              "conditions": [],
-              "duration_bar": true,
-              "duration_text": false,
-              "stacks_text": false
-            },
-            {
-              "enabled": true,
-              "name": "Fractal Savant",
-              "trigger": {
-                "source": {
-                  "type": "Buff",
-                  "combatant": "Player",
-                  "ids": [
-                    47248
-                  ]
-                },
-                "threshold": {
-                  "threshold_type": "Present",
-                  "amount_type": "Intensity"
-                }
-              },
-              "filter": {
-                "player": {
-                  "combat": null,
-                  "weapons": [],
-                  "weapon_mode": "Any",
-                  "sigils": [],
-                  "sigil_mode": "Any",
-                  "relics": [],
-                  "traits": [],
-                  "trait_mode": "All",
-                  "specs": [],
-                  "skill_selections": [],
-                  "skill_selections_mode": "All",
-                  "prof_selections": [],
-                  "pets": [],
-                  "pet_mode": "All",
-                  "mounts": []
-                },
-                "map": {
-                  "category": [],
-                  "whitelist": true,
-                  "ids": []
-                }
-              },
-              "icon": "Automatic",
-              "tint": [
-                1.0,
-                1.0,
-                1.0,
-                1.0
-              ],
-              "zoom": 1.0,
-              "round": 0.0,
-              "border_size": 1.0,
-              "border_color": [
-                0.9882353,
-                0.8156863,
-                0.043137256,
-                1.0
-              ],
-              "conditions": [],
-              "duration_bar": true,
-              "duration_text": false,
-              "stacks_text": false
-            },
-            {
-              "enabled": true,
-              "name": "Fractal Prodigy",
-              "trigger": {
-                "source": {
-                  "type": "Buff",
-                  "combatant": "Player",
-                  "ids": [
-                    48191
-                  ]
-                },
-                "threshold": {
-                  "threshold_type": "Present",
-                  "amount_type": "Intensity"
-                }
-              },
-              "filter": {
-                "player": {
-                  "combat": null,
-                  "weapons": [],
-                  "weapon_mode": "Any",
-                  "sigils": [],
-                  "sigil_mode": "Any",
-                  "relics": [],
-                  "traits": [],
-                  "trait_mode": "All",
-                  "specs": [],
-                  "skill_selections": [],
-                  "skill_selections_mode": "All",
-                  "prof_selections": [],
-                  "pets": [],
-                  "pet_mode": "All",
-                  "mounts": []
-                },
-                "map": {
-                  "category": [],
-                  "whitelist": true,
-                  "ids": []
-                }
-              },
-              "icon": "Automatic",
-              "tint": [
-                1.0,
-                1.0,
-                1.0,
-                1.0
-              ],
-              "zoom": 1.0,
-              "round": 0.0,
-              "border_size": 1.0,
-              "border_color": [
-                1.0,
-                0.6431373,
-                0.019607844,
-                1.0
-              ],
-              "conditions": [],
-              "duration_bar": true,
-              "duration_text": false,
-              "stacks_text": false
-            },
-            {
-              "enabled": true,
-              "name": "Fractal Champion",
-              "trigger": {
-                "source": {
-                  "type": "Buff",
-                  "combatant": "Player",
-                  "ids": [
-                    48414
-                  ]
-                },
-                "threshold": {
-                  "threshold_type": "Present",
-                  "amount_type": "Intensity"
-                }
-              },
-              "filter": {
-                "player": {
-                  "combat": null,
-                  "weapons": [],
-                  "weapon_mode": "Any",
-                  "sigils": [],
-                  "sigil_mode": "Any",
-                  "relics": [],
-                  "traits": [],
-                  "trait_mode": "All",
-                  "specs": [],
-                  "skill_selections": [],
-                  "skill_selections_mode": "All",
-                  "prof_selections": [],
-                  "pets": [],
-                  "pet_mode": "All",
-                  "mounts": []
-                },
-                "map": {
-                  "category": [],
-                  "whitelist": true,
-                  "ids": []
-                }
-              },
-              "icon": "Automatic",
-              "tint": [
-                1.0,
-                1.0,
-                1.0,
-                1.0
-              ],
-              "zoom": 1.0,
-              "round": 0.0,
-              "border_size": 1.0,
-              "border_color": [
-                0.9843137,
-                0.24313726,
-                0.5529412,
-                1.0
-              ],
-              "conditions": [],
-              "duration_bar": true,
-              "duration_text": false,
-              "stacks_text": false
-            },
-            {
-              "enabled": true,
-              "name": "Fractal God",
-              "trigger": {
-                "source": {
-                  "type": "Buff",
-                  "combatant": "Player",
-                  "ids": [
-                    47222
-                  ]
-                },
-                "threshold": {
-                  "threshold_type": "Present",
-                  "amount_type": "Intensity"
-                }
-              },
-              "filter": {
-                "player": {
-                  "combat": null,
-                  "weapons": [],
-                  "weapon_mode": "Any",
-                  "sigils": [],
-                  "sigil_mode": "Any",
-                  "relics": [],
-                  "traits": [],
-                  "trait_mode": "All",
-                  "specs": [],
-                  "skill_selections": [],
-                  "skill_selections_mode": "All",
-                  "prof_selections": [],
-                  "pets": [],
-                  "pet_mode": "All",
-                  "mounts": []
-                },
-                "map": {
-                  "category": [],
-                  "whitelist": true,
-                  "ids": []
-                }
-              },
-              "icon": "Automatic",
-              "tint": [
-                1.0,
-                1.0,
-                1.0,
-                1.0
-              ],
-              "zoom": 1.0,
-              "round": 0.0,
-              "border_size": 1.0,
-              "border_color": [
-                0.29803923,
-                0.07450981,
-                0.6156863,
-                1.0
-              ],
-              "conditions": [],
-              "duration_bar": true,
-              "duration_text": false,
-              "stacks_text": false
-            },
-            {
-              "enabled": true,
-              "name": "Mist Defensive Potion",
-              "trigger": {
-                "source": {
-                  "type": "Buff",
-                  "combatant": "Player",
-                  "ids": [
-                    32134
-                  ]
-                },
-                "threshold": {
-                  "threshold_type": "Always",
-                  "amount_type": "Intensity"
-                }
-              },
-              "filter": {
-                "player": {
-                  "combat": null,
-                  "weapons": [],
-                  "weapon_mode": "Any",
-                  "sigils": [],
-                  "sigil_mode": "Any",
-                  "relics": [],
-                  "traits": [],
-                  "trait_mode": "All",
-                  "specs": [],
-                  "skill_selections": [],
-                  "skill_selections_mode": "All",
-                  "prof_selections": [],
-                  "pets": [],
-                  "pet_mode": "All",
-                  "mounts": []
-                },
-                "map": {
-                  "category": [],
-                  "whitelist": true,
-                  "ids": []
-                }
-              },
-              "icon": "Automatic",
-              "tint": [
-                1.0,
-                1.0,
-                1.0,
-                1.0
-              ],
-              "zoom": 1.0,
-              "round": 0.0,
-              "border_size": 1.0,
-              "border_color": [
-                0.9882353,
-                0.8156863,
-                0.043137256,
-                1.0
-              ],
-              "conditions": [
-                {
-                  "trigger": {
-                    "ProgressThreshold": {
-                      "threshold_type": "Missing",
-                      "amount_type": "Intensity"
-                    }
-                  },
-                  "properties": {
-                    "tint": [
-                      1.0,
-                      1.0,
-                      1.0,
-                      0.29411766
-                    ],
-                    "zoom": null,
-                    "round": null,
-                    "border_size": null,
-                    "border_color": null
-                  }
-                }
-              ],
-              "duration_bar": true,
-              "duration_text": false,
-              "stacks_text": false
-            },
-            {
-              "enabled": true,
-              "name": "Mist Mobility Potion",
-              "trigger": {
-                "source": {
-                  "type": "Buff",
-                  "combatant": "Player",
-                  "ids": [
-                    33024
-                  ]
-                },
-                "threshold": {
-                  "threshold_type": "Always",
-                  "amount_type": "Intensity"
-                }
-              },
-              "filter": {
-                "player": {
-                  "combat": null,
-                  "weapons": [],
-                  "weapon_mode": "Any",
-                  "sigils": [],
-                  "sigil_mode": "Any",
-                  "relics": [],
-                  "traits": [],
-                  "trait_mode": "All",
-                  "specs": [],
-                  "skill_selections": [],
-                  "skill_selections_mode": "All",
-                  "prof_selections": [],
-                  "pets": [],
-                  "pet_mode": "All",
-                  "mounts": []
-                },
-                "map": {
-                  "category": [],
-                  "whitelist": true,
-                  "ids": []
-                }
-              },
-              "icon": "Automatic",
-              "tint": [
-                1.0,
-                1.0,
-                1.0,
-                1.0
-              ],
-              "zoom": 1.0,
-              "round": 0.0,
-              "border_size": 1.0,
-              "border_color": [
-                0.9882353,
-                0.8156863,
-                0.043137256,
-                1.0
-              ],
-              "conditions": [
-                {
-                  "trigger": {
-                    "ProgressThreshold": {
-                      "threshold_type": "Missing",
-                      "amount_type": "Intensity"
-                    }
-                  },
-                  "properties": {
-                    "tint": [
-                      1.0,
-                      1.0,
-                      1.0,
-                      0.29411766
-                    ],
-                    "zoom": null,
-                    "round": null,
-                    "border_size": null,
-                    "border_color": null
-                  }
-                }
-              ],
-              "duration_bar": true,
-              "duration_text": false,
-              "stacks_text": false
-            },
-            {
-              "enabled": true,
-              "name": "Mist Offensive Potion",
-              "trigger": {
-                "source": {
-                  "type": "Buff",
-                  "combatant": "Player",
-                  "ids": [
-                    32473
-                  ]
-                },
-                "threshold": {
-                  "threshold_type": "Present",
-                  "amount_type": "Intensity"
-                }
-              },
-              "filter": {
-                "player": {
-                  "combat": null,
-                  "weapons": [],
-                  "weapon_mode": "Any",
-                  "sigils": [],
-                  "sigil_mode": "Any",
-                  "relics": [],
-                  "traits": [],
-                  "trait_mode": "All",
-                  "specs": [],
-                  "skill_selections": [],
-                  "skill_selections_mode": "All",
-                  "prof_selections": [],
-                  "pets": [],
-                  "pet_mode": "All",
-                  "mounts": []
-                },
-                "map": {
-                  "category": [],
-                  "whitelist": true,
-                  "ids": []
-                }
-              },
-              "icon": "Automatic",
-              "tint": [
-                1.0,
-                1.0,
-                1.0,
-                1.0
-              ],
-              "zoom": 1.0,
-              "round": 0.0,
-              "border_size": 1.0,
-              "border_color": [
-                0.9882353,
-                0.8156863,
-                0.043137256,
-                1.0
-              ],
-              "conditions": [
-                {
-                  "trigger": {
-                    "ProgressThreshold": {
-                      "threshold_type": "Missing",
-                      "amount_type": "Intensity"
-                    }
-                  },
-                  "properties": {
-                    "tint": [
-                      1.0,
-                      1.0,
-                      1.0,
-                      0.29411766
-                    ],
-                    "zoom": null,
-                    "round": null,
-                    "border_size": null,
-                    "border_color": null
-                  }
-                }
-              ],
-              "duration_bar": true,
-              "duration_text": false,
-              "stacks_text": false
-            }
-          ]
-        },
-        {
-          "enabled": true,
           "name": "Jade Tech",
           "anchor": "Parent",
           "pos": [
@@ -43677,6 +44045,311 @@
             },
             {
               "enabled": true,
+              "name": "Recycler: Karma",
+              "trigger": {
+                "source": {
+                  "type": "Buff",
+                  "combatant": "Player",
+                  "ids": [
+                    63857
+                  ]
+                },
+                "threshold": {
+                  "threshold_type": "Present",
+                  "amount_type": "Intensity"
+                }
+              },
+              "filter": {
+                "player": {
+                  "combat": null,
+                  "weapons": [],
+                  "weapon_mode": "Any",
+                  "sigils": [],
+                  "sigil_mode": "Any",
+                  "relics": [],
+                  "traits": [],
+                  "trait_mode": "All",
+                  "specs": [],
+                  "skill_selections": [],
+                  "skill_selections_mode": "All",
+                  "prof_selections": [],
+                  "pets": [],
+                  "pet_mode": "All",
+                  "mounts": []
+                },
+                "map": {
+                  "category": [],
+                  "whitelist": true,
+                  "ids": []
+                }
+              },
+              "icon": "Automatic",
+              "tint": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ],
+              "zoom": 1.0,
+              "round": 0.0,
+              "border_size": 0.0,
+              "border_color": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "conditions": [],
+              "duration_bar": false,
+              "duration_text": false,
+              "stacks_text": false
+            },
+            {
+              "enabled": true,
+              "name": "Recycler: Jade Slivers",
+              "trigger": {
+                "source": {
+                  "type": "Buff",
+                  "combatant": "Player",
+                  "ids": [
+                    65221
+                  ]
+                },
+                "threshold": {
+                  "threshold_type": "Present",
+                  "amount_type": "Intensity"
+                }
+              },
+              "filter": {
+                "player": {
+                  "combat": null,
+                  "weapons": [],
+                  "weapon_mode": "Any",
+                  "sigils": [],
+                  "sigil_mode": "Any",
+                  "relics": [],
+                  "traits": [],
+                  "trait_mode": "All",
+                  "specs": [],
+                  "skill_selections": [],
+                  "skill_selections_mode": "All",
+                  "prof_selections": [],
+                  "pets": [],
+                  "pet_mode": "All",
+                  "mounts": []
+                },
+                "map": {
+                  "category": [],
+                  "whitelist": true,
+                  "ids": []
+                }
+              },
+              "icon": "Automatic",
+              "tint": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ],
+              "zoom": 1.0,
+              "round": 0.0,
+              "border_size": 0.0,
+              "border_color": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "conditions": [],
+              "duration_bar": false,
+              "duration_text": false,
+              "stacks_text": false
+            },
+            {
+              "enabled": true,
+              "name": "Recycler: Bloodstone Dust",
+              "trigger": {
+                "source": {
+                  "type": "Buff",
+                  "combatant": "Player",
+                  "ids": [
+                    64113
+                  ]
+                },
+                "threshold": {
+                  "threshold_type": "Present",
+                  "amount_type": "Intensity"
+                }
+              },
+              "filter": {
+                "player": {
+                  "combat": null,
+                  "weapons": [],
+                  "weapon_mode": "Any",
+                  "sigils": [],
+                  "sigil_mode": "Any",
+                  "relics": [],
+                  "traits": [],
+                  "trait_mode": "All",
+                  "specs": [],
+                  "skill_selections": [],
+                  "skill_selections_mode": "All",
+                  "prof_selections": [],
+                  "pets": [],
+                  "pet_mode": "All",
+                  "mounts": []
+                },
+                "map": {
+                  "category": [],
+                  "whitelist": true,
+                  "ids": []
+                }
+              },
+              "icon": "Automatic",
+              "tint": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ],
+              "zoom": 1.0,
+              "round": 0.0,
+              "border_size": 0.0,
+              "border_color": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "conditions": [],
+              "duration_bar": false,
+              "duration_text": false,
+              "stacks_text": false
+            },
+            {
+              "enabled": true,
+              "name": "Recycler: Dragonite Ore",
+              "trigger": {
+                "source": {
+                  "type": "Buff",
+                  "combatant": "Player",
+                  "ids": [
+                    65302
+                  ]
+                },
+                "threshold": {
+                  "threshold_type": "Present",
+                  "amount_type": "Intensity"
+                }
+              },
+              "filter": {
+                "player": {
+                  "combat": null,
+                  "weapons": [],
+                  "weapon_mode": "Any",
+                  "sigils": [],
+                  "sigil_mode": "Any",
+                  "relics": [],
+                  "traits": [],
+                  "trait_mode": "All",
+                  "specs": [],
+                  "skill_selections": [],
+                  "skill_selections_mode": "All",
+                  "prof_selections": [],
+                  "pets": [],
+                  "pet_mode": "All",
+                  "mounts": []
+                },
+                "map": {
+                  "category": [],
+                  "whitelist": true,
+                  "ids": []
+                }
+              },
+              "icon": "Automatic",
+              "tint": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ],
+              "zoom": 1.0,
+              "round": 0.0,
+              "border_size": 0.0,
+              "border_color": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "conditions": [],
+              "duration_bar": false,
+              "duration_text": false,
+              "stacks_text": false
+            },
+            {
+              "enabled": true,
+              "name": "Recycler: Empyreal Fragments",
+              "trigger": {
+                "source": {
+                  "type": "Buff",
+                  "combatant": "Player",
+                  "ids": [
+                    66050
+                  ]
+                },
+                "threshold": {
+                  "threshold_type": "Present",
+                  "amount_type": "Intensity"
+                }
+              },
+              "filter": {
+                "player": {
+                  "combat": null,
+                  "weapons": [],
+                  "weapon_mode": "Any",
+                  "sigils": [],
+                  "sigil_mode": "Any",
+                  "relics": [],
+                  "traits": [],
+                  "trait_mode": "All",
+                  "specs": [],
+                  "skill_selections": [],
+                  "skill_selections_mode": "All",
+                  "prof_selections": [],
+                  "pets": [],
+                  "pet_mode": "All",
+                  "mounts": []
+                },
+                "map": {
+                  "category": [],
+                  "whitelist": true,
+                  "ids": []
+                }
+              },
+              "icon": "Automatic",
+              "tint": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ],
+              "zoom": 1.0,
+              "round": 0.0,
+              "border_size": 0.0,
+              "border_color": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "conditions": [],
+              "duration_bar": false,
+              "duration_text": false,
+              "stacks_text": false
+            },
+            {
+              "enabled": true,
               "name": "Skiff Supercharger 1",
               "trigger": {
                 "source": {
@@ -43806,6 +44479,189 @@
                   "combatant": "Player",
                   "ids": [
                     66141
+                  ]
+                },
+                "threshold": {
+                  "threshold_type": "Present",
+                  "amount_type": "Intensity"
+                }
+              },
+              "filter": {
+                "player": {
+                  "combat": null,
+                  "weapons": [],
+                  "weapon_mode": "Any",
+                  "sigils": [],
+                  "sigil_mode": "Any",
+                  "relics": [],
+                  "traits": [],
+                  "trait_mode": "All",
+                  "specs": [],
+                  "skill_selections": [],
+                  "skill_selections_mode": "All",
+                  "prof_selections": [],
+                  "pets": [],
+                  "pet_mode": "All",
+                  "mounts": []
+                },
+                "map": {
+                  "category": [],
+                  "whitelist": true,
+                  "ids": []
+                }
+              },
+              "icon": "Automatic",
+              "tint": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ],
+              "zoom": 1.0,
+              "round": 0.0,
+              "border_size": 1.0,
+              "border_color": [
+                0.9882353,
+                0.8156863,
+                0.043137256,
+                1.0
+              ],
+              "conditions": [],
+              "duration_bar": false,
+              "duration_text": false,
+              "stacks_text": false
+            },
+            {
+              "enabled": true,
+              "name": "Mount Energy Booster 1",
+              "trigger": {
+                "source": {
+                  "type": "Buff",
+                  "combatant": "Player",
+                  "ids": [
+                    65572
+                  ]
+                },
+                "threshold": {
+                  "threshold_type": "Present",
+                  "amount_type": "Intensity"
+                }
+              },
+              "filter": {
+                "player": {
+                  "combat": null,
+                  "weapons": [],
+                  "weapon_mode": "Any",
+                  "sigils": [],
+                  "sigil_mode": "Any",
+                  "relics": [],
+                  "traits": [],
+                  "trait_mode": "All",
+                  "specs": [],
+                  "skill_selections": [],
+                  "skill_selections_mode": "All",
+                  "prof_selections": [],
+                  "pets": [],
+                  "pet_mode": "All",
+                  "mounts": []
+                },
+                "map": {
+                  "category": [],
+                  "whitelist": true,
+                  "ids": []
+                }
+              },
+              "icon": "Automatic",
+              "tint": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ],
+              "zoom": 1.0,
+              "round": 0.0,
+              "border_size": 1.0,
+              "border_color": [
+                0.38431373,
+                0.6431373,
+                0.85490197,
+                1.0
+              ],
+              "conditions": [],
+              "duration_bar": false,
+              "duration_text": false,
+              "stacks_text": false
+            },
+            {
+              "enabled": true,
+              "name": "Mount Energy Booster 2",
+              "trigger": {
+                "source": {
+                  "type": "Buff",
+                  "combatant": "Player",
+                  "ids": [
+                    64382
+                  ]
+                },
+                "threshold": {
+                  "threshold_type": "Present",
+                  "amount_type": "Intensity"
+                }
+              },
+              "filter": {
+                "player": {
+                  "combat": null,
+                  "weapons": [],
+                  "weapon_mode": "Any",
+                  "sigils": [],
+                  "sigil_mode": "Any",
+                  "relics": [],
+                  "traits": [],
+                  "trait_mode": "All",
+                  "specs": [],
+                  "skill_selections": [],
+                  "skill_selections_mode": "All",
+                  "prof_selections": [],
+                  "pets": [],
+                  "pet_mode": "All",
+                  "mounts": []
+                },
+                "map": {
+                  "category": [],
+                  "whitelist": true,
+                  "ids": []
+                }
+              },
+              "icon": "Automatic",
+              "tint": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ],
+              "zoom": 1.0,
+              "round": 0.0,
+              "border_size": 1.0,
+              "border_color": [
+                0.101960786,
+                0.5764706,
+                0.023529412,
+                1.0
+              ],
+              "conditions": [],
+              "duration_bar": false,
+              "duration_text": false,
+              "stacks_text": false
+            },
+            {
+              "enabled": true,
+              "name": "Mount Energy Booster 3",
+              "trigger": {
+                "source": {
+                  "type": "Buff",
+                  "combatant": "Player",
+                  "ids": [
+                    65888
                   ]
                 },
                 "threshold": {
